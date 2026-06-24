@@ -1,5 +1,4 @@
 # 📊 Telco Customer Churn Prediction and Customer Segmentation
-
 ## Project Overview
 
 Customer churn is one of the major challenges faced by telecom companies, as losing existing customers directly affects revenue and long-term growth. The goal of this project is to analyze customer behavior, identify factors associated with churn, and build a predictive model that can help businesses proactively retain at-risk customers.
